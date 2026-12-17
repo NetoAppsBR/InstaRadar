@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InstaRadar</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 330px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f1117;
+      color: #f3f4f6;
+      padding: 16px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .header img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+    .header h1 {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+    .header p {
+      font-size: 11px;
+      color: #9ca3af;
+    }
+    .card {
+      background: #171a23;
+      border: 1px solid #262b38;
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      margin-bottom: 6px;
+    }
+    .row:last-child { margin-bottom: 0; }
+    .muted { color: #9ca3af; }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: #232838;
+      color: #e5e7eb;
+    }
+    .badge.ok { background: rgba(16, 185, 129, 0.16); color: #34d399; }
+    .badge.warn { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, #6366f1, #ec4899);
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .btn-secondary {
+      background: #1f2430;
+      color: #e5e7eb;
+      border: 1px solid #2e3445;
+      font-size: 12.5px;
+      padding: 9px 12px;
+    }
+    .btn:hover { opacity: 0.92; }
+    .toggle-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .toggle-label { font-size: 12.5px; font-weight: 500; }
+    .toggle-sub { font-size: 11px; color: #9ca3af; margin-top: 2px; }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: #ec4899;
+      cursor: pointer;
+    }
+    .status-msg {
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: #93c5fd;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" alt="InstaRadar" />
+    <div>
+      <h1>InstaRadar</h1>
+      <p>Monitor de seguidores e unfollows</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <span class="muted">Última checagem automática</span>
+      <span id="lastScan" class="badge">Nunca</span>
+    </div>
+    <div class="row">
+      <span class="muted">E-mail configurado</span>
+      <span id="emailStatus" class="badge warn">Pendente</span>
+    </div>
+    <div class="row">
+      <span class="muted">Último resultado</span>
+      <span id="lastResult" style="font-size: 11.5px; text-align: right; max-width: 180px;">—</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="toggle-row">
+      <div>
+        <div class="toggle-label">Checagem semanal automática</div>
+        <div class="toggle-sub" id="intervalSub">A cada 7 dias (com o navegador aberto)</div>
+      </div>
+      <input type="checkbox" id="scheduleToggle" />
+    </div>
+  </div>
+
+  <button id="openPanelBtn" class="btn btn-primary">Abrir Painel no Instagram</button>
+  <button id="runNowBtn" class="btn btn-secondary">Rodar checagem silenciosa agora</button>
+  <div id="statusMsg" class="status-msg"></div>
+
+  <script src="core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InstaRadar — Monitor de Seguidores para Instagram (PT-BR)</title>
+  <link rel="icon" type="image/png" href="icon128.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #151b2e 0%, #0b0e17 60%);
+      color: #f3f4f6;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+    .hero img {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.16);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      color: #93c5fd;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 46px);
+      font-weight: 800;
+      letter-spacing: -0.8px;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      font-size: 17px;
+      color: #9ca3af;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.12s, opacity 0.15s, background 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+    .btn-secondary {
+      background: #171c2b;
+      color: #e5e7eb;
+      border: 1px solid #2d3650;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: rgba(21, 26, 40, 0.85);
+      border: 1px solid #252d44;
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: #f9fafb;
+    }
+    .card p {
+      font-size: 13.5px;
+      color: #9ca3af;
+    }
+    .steps {
+      background: rgba(21, 26, 40, 0.9);
+      border: 1px solid #252d44;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 32px;
+    }
+    .steps h2 {
+      font-size: 20px;
+      margin-bottom: 14px;
+    }
+    .steps ol {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: #d1d5db;
+      font-size: 14.5px;
+    }
+    .steps code {
+      background: #0f1320;
+      border: 1px solid #2b344d;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #93c5fd;
+    }
+    .privacy {
+      text-align: center;
+      font-size: 13px;
+      color: #9ca3af;
+      padding-top: 12px;
+      border-top: 1px solid #1f2538;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <img src="icon128.png" alt="InstaRadar" />
+      <div><span class="badge">Extensão Gratuita • Chrome e Edge • PT-BR</span></div>
+      <h1>InstaRadar</h1>
+      <p class="subtitle">
+        Veja quem não te segue de volta, acompanhe quem deixou de seguir recentemente, proteja seus amigos e receba relatórios automáticos no Gmail — 100% local no seu navegador.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/NetoAppsBR/InstaRadar/releases/latest">Baixar InstaRadar v1.0.0 (.zip)</a>
+        <a class="btn btn-secondary" href="https://github.com/NetoAppsBR/InstaRadar">Ver código no GitHub</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Seleção rápida e prática</h2>
+        <p>Caixinha ao lado da foto, clique na linha inteira, Shift + Clique para intervalos, Selecionar todos, Até o limite diário e barra flutuante no rodapé.</p>
+      </article>
+      <article class="card">
+        <h2>Unfollow individual em 2 cliques</h2>
+        <p>Botão isolado no canto direito com confirmação instantânea ("Tem certeza? Sim") para evitar cliques por engano, sempre respeitando o limite diário.</p>
+      </article>
+      <article class="card">
+        <h2>Histórico e Novos Seguidores</h2>
+        <p>Compara cada escaneamento com o anterior para mostrar quem deixou de seguir, quem começou a te seguir e quem são seus fãs.</p>
+      </article>
+      <article class="card">
+        <h2>Proteção anti-bloqueio</h2>
+        <p>Pausas humanizadas, teto diário configurável (padrão: 20/dia), escaneamento resumível e freio de emergência automático.</p>
+      </article>
+      <article class="card">
+        <h2>Relatório grátis no Gmail</h2>
+        <p>Agendamento semanal, quinzenal ou mensal usando seu próprio Google Apps Script, com botão de copiar o código direto nas Configurações.</p>
+      </article>
+      <article class="card">
+        <h2>100% privado e transparente</h2>
+        <p>Roda somente na sua sessão do navegador, sem pedir senha e sem servidores externos. Código aberto sob licença MIT.</p>
+      </article>
+    </section>
+
+    <section class="steps">
+      <h2>Como instalar em 1 minuto</h2>
+      <ol>
+        <li>Baixe o arquivo <code>InstaRadar-v1.0.0.zip</code> nos <strong>Releases</strong> e descompacte em uma pasta fixa no seu computador.</li>
+        <li>Abra <code>chrome://extensions</code> no Google Chrome (ou <code>edge://extensions</code> no Microsoft Edge) e ative o <strong>Modo do desenvolvedor</strong>.</li>
+        <li>Clique em <strong>Carregar sem compactação</strong> e selecione a pasta <code>extension</code>.</li>
+        <li>Fixe o <strong>InstaRadar</strong> na barra do navegador, abra o Instagram logado e clique no ícone azul com o <strong>N</strong>.</li>
+      </ol>
+    </section>
+
+    <footer class="privacy">
+      InstaRadar v1.0.0 • Open Source (MIT) • Sem coleta de dados • Sem senha
+    </footer>
+  </main>
+</body>
+</html>

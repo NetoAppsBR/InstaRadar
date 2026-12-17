@@ -1,0 +1,13 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pacotes de release locais
+*.zip
+
+# Node / Editor
+node_modules/
+.vscode/
+.idea/
+*.log
